@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+celery
+pydantic
+pydantic[email]
+requests
